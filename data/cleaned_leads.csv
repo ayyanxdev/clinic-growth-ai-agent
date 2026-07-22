@@ -1,0 +1,11 @@
+lead_id,name,phone,email,source,service_interest,budget,urgency,previous_contact,status
+1,Ali Khan,03001234567,ali@gmail.com,Facebook Ads,Dental Implant,High,Immediate,No,New
+2,Sara Ahmed,03111222333,sara@gmail.com,Google Ads,Teeth Whitening,Medium,Low,No,New
+3,Hassan Raza,03221234567,hassan@gmail.com,Website,Dental Checkup,Low,Medium,Yes,Contacted
+4,Ayesha Malik,03331234567,ayesha@gmail.com,Instagram,Braces Treatment,High,Immediate,No,New
+5,Usman Tariq,03441234567,usman@gmail.com,Referral,Physiotherapy Session,Medium,Medium,Yes,Contacted
+6,Fatima Noor,03551234567,fatima@gmail.com,Facebook Ads,Back Pain Therapy,High,Immediate,No,New
+7,Bilal Ahmed,03661234567,bilal@gmail.com,Website,General Consultation,Low,Low,No,New
+8,Zainab Ali,03771234567,zainab@gmail.com,Google Ads,Dental Implant,High,Immediate,No,New
+9,Omer Shah,03881234567,omer@gmail.com,Instagram,Knee Physiotherapy,Medium,Medium,Yes,Contacted
+10,Hira Khan,03991234567,hira@gmail.com,Facebook Ads,Root Canal Treatment,High,Immediate,No,New
